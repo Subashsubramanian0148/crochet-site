@@ -1,0 +1,13 @@
+Put your granny square photos in this folder with these names. They appear in the guide on the next page load.
+
+round-1.jpg   after round 1 (mustard)
+round-2.jpg   after round 2 (mustard)
+round-3.jpg   after round 3 (rose)
+round-4.jpg   after round 4 (cream)
+round-5.jpg   after round 5 (blue)
+round-6.jpg   after round 6 (rust)
+round-7.jpg   the border, before finishing
+finished.jpg  pinned, dried and trimmed
+
+.jpg, .jpeg, .png and .webp all work. iPhone .heic files don't: export them as JPEG first.
+Take them from straight above, roughly square, in daylight.

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" data-auth="out">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account | Magic Ring</title>
+  <meta name="description" content="It takes a minute, then you can choose what to make.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400..700&family=Libre+Caslon+Condensed:ital,wght@0,400..700;1,400..700&display=swap">
+  <link rel="stylesheet" href="/site.css">
+</head>
+<body class="auth">
+  <header class="nav nav-auth"><a class="logo" href="/" aria-label="Magic Ring, home"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10" fill="none" stroke="#c4265a" stroke-width="7"/><circle cx="16" cy="16" r="10" fill="none" stroke="#f0a3bb" stroke-width="7" stroke-dasharray="1.4 3.836"/></svg><span>Magic Ring</span></a></header>
+  <main class="auth-main">
+    <div class="card">
+      <h1>Create your account</h1>
+      <p class="card-sub">It takes a minute, then you can choose what to make.</p>
+      <form method="post" action="/api/signup" data-api="/api/signup" novalidate>
+          <p class="form-error" role="alert" hidden></p>
+          <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error" required maxlength="60"><p class="error" id="name-error"></p></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error" required><p class="error" id="email-error"></p></div>
+          <div class="field"><label for="password">Password</label><div class="with-toggle"><input id="password" name="password" type="password" autocomplete="new-password" aria-describedby="password-hint password-error" required><button type="button" class="toggle" aria-label="Show password">Show</button></div><p class="hint" id="password-hint">At least 8 characters.</p><p class="error" id="password-error"></p></div>
+          <button class="pill" type="submit">Create account</button>
+      </form>
+      <p class="card-alt">Already have an account? <a href="/signin">Sign in</a></p>
+    </div>
+  </main>
+  <script src="/site.js" defer></script>
+</body>
+</html>

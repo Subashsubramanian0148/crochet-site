@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-auth="out">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your pieces | Magic Ring</title>
+  <meta name="description" content="Choose what to crochet.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap">
+  <link rel="stylesheet" href="/site.css">
+</head>
+<body class="inside">
+  <div class="inside-top">
+    <header class="nav nav-inside">
+      <a class="logo" href="/" aria-label="Magic Ring, home"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10" fill="none" stroke="#f4862a" stroke-width="7"/><circle cx="16" cy="16" r="10" fill="none" stroke="#ffd05a" stroke-width="7" stroke-dasharray="1.4 3.836"/></svg><span>Magic Ring</span></a>
+      <div class="nav-end"><span class="who">{{name}}</span><button class="pill pill-small pill-ghost" type="button" data-signout>Sign out</button></div>
+    </header>
+    <h1>Hello, {{name}}. What shall we <em>make?</em></h1>
+    <p class="lede">The coaster, granny square and sunflower are ready. The other three are still being written, and will open from here.</p>
+    <p class="form-error" role="alert" hidden></p>
+  </div>
+  <main class="inside-main">
+        <h2 class="sr">Pieces</h2>
+        <ul class="pieces">
+        <li class="piece">
+          <img src="/img/photo-coaster.jpg" width="900" height="900" alt="" loading="lazy">
+          <h3><a href="/pieces/coaster">Scalloped coaster</a></h3>
+          <p class="piece-meta">First project, about 2 hours</p>
+          <p>Working in the round, and keeping it flat.</p><span class="open">{{coaster}}</span>
+        </li>
+        <li class="piece">
+          <img src="/img/photo-granny.jpg" width="900" height="900" alt="" loading="lazy">
+          <h3><a href="/pieces/granny">Granny square</a></h3>
+          <p class="piece-meta">First project, 3 to 4 hours</p>
+          <p>Groups, corners and changing colour.</p><span class="open">{{granny}}</span>
+        </li>
+        <li class="piece">
+          <img src="/img/photo-sunflower.jpg" width="900" height="900" alt="" loading="lazy">
+          <h3><a href="/pieces/sunflower">Sunflower</a></h3>
+          <p class="piece-meta">Easy, about 3 hours</p>
+          <p>A spiral, two layers of petals and five kinds of stitch.</p><span class="open">{{sunflower}}</span>
+        </li>
+        <li class="piece">
+          <img src="/img/photo-scarf.jpg" width="900" height="900" alt="" loading="lazy">
+          <h3>Shell scarf</h3>
+          <p class="piece-meta">Easy, a few evenings</p>
+          <p>One repeated stitch, straight edges and a fringe.</p><span class="soon">Guide coming soon</span>
+        </li>
+        <li class="piece">
+          <img src="/img/photo-beanie.jpg" width="900" height="900" alt="" loading="lazy">
+          <h3>Striped beanie</h3>
+          <p class="piece-meta">Some practice, a weekend</p>
+          <p>Decreasing for a crown, ribbing and a pompom.</p><span class="soon">Guide coming soon</span>
+        </li>
+        <li class="piece">
+          <img src="/img/photo-bunny.jpg" width="900" height="900" alt="" loading="lazy">
+          <h3>Little bunny</h3>
+          <p class="piece-meta">Some practice, a weekend</p>
+          <p>Stuffed shapes, sewing up and placing a face.</p><span class="soon">Guide coming soon</span>
+        </li>
+        </ul>
+  </main>
+  <script src="/site.js" defer></script>
+</body>
+</html>

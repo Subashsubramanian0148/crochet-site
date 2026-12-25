@@ -1,0 +1,14 @@
+Put your sunflower photos in this folder with these names. They appear in the guide on the next page load.
+
+round-1.jpg   after round 1 (brown)
+round-2.jpg   after round 2 (brown)
+round-3.jpg   after round 3 (brown)
+round-4.jpg   after round 4 (brown)
+round-5.jpg   after round 5 (brown)
+round-6.jpg   the finished centre
+round-7.jpg   the front petals
+round-8.jpg   the back petals, before finishing
+finished.jpg  pinned, dried and shaped
+
+.jpg, .jpeg, .png and .webp all work. iPhone .heic files don't: export them as JPEG first.
+Take them from straight above, roughly square, in daylight.

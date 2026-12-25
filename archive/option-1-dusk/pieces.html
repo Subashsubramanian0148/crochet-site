@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-auth="out" data-option="1">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your pieces | Magic Ring</title>
+  <meta name="description" content="Choose what to crochet.">
+  <meta name="theme-color" content="#262a6e">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400..700&family=Libre+Caslon+Condensed:ital,wght@0,400..700;1,400..700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,400..600;1,5..1200,400..600&family=Figtree:wght@400..700&family=Schibsted+Grotesk:wght@400..900&family=Urbanist:wght@300..700&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap">
+  <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="/options.css">
+</head>
+<body class="inside">
+  <div class="inside-top">
+    <header class="nav nav-inside">
+      <a class="logo" href="/" aria-label="Magic Ring, home"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10" fill="none" stroke="#f4862a" stroke-width="7"/><circle cx="16" cy="16" r="10" fill="none" stroke="#ffd05a" stroke-width="7" stroke-dasharray="1.4 3.836"/></svg><span>Magic Ring</span></a>
+      <div class="nav-end"><span class="who">{{name}}</span><button class="pill pill-small pill-ghost" type="button" data-signout>Sign out</button></div>
+    </header>
+    <h1>Hello, {{name}}. What shall we <em>make?</em></h1>
+    <p class="lede">These are your six pieces. The step-by-step guides are being written and will open from here.</p>
+    <p class="form-error" role="alert" hidden></p>
+  </div>
+  <div class="edging" aria-hidden="true"></div>
+  <main class="dawn inside-main">
+        <h2 class="sr">Pieces</h2>
+        <ul class="pieces">
+        <li class="piece">
+          <img src="/img/photo-granny.jpg" width="900" height="900" alt="" loading="lazy">
+          <h3>Granny square</h3>
+          <p class="piece-meta">First project, about 2 hours</p>
+          <p>Clusters, corners and changing colour.</p><span class="soon">Guide coming soon</span>
+        </li>
+        <li class="piece">
+          <img src="/img/photo-coaster.jpg" width="900" height="900" alt="" loading="lazy">
+          <h3>Scalloped coaster</h3>
+          <p class="piece-meta">First project, about 1 hour</p>
+          <p>Working in the round, and keeping it flat.</p><span class="soon">Guide coming soon</span>
+        </li>
+        <li class="piece">
+          <img src="/img/photo-sunflower.jpg" width="900" height="900" alt="" loading="lazy">
+          <h3>Sunflower</h3>
+          <p class="piece-meta">Easy, about 2 hours</p>
+          <p>Shaping petals, and joining them to a centre.</p><span class="soon">Guide coming soon</span>
+        </li>
+        <li class="piece">
+          <img src="/img/photo-scarf.jpg" width="900" height="900" alt="" loading="lazy">
+          <h3>Shell scarf</h3>
+          <p class="piece-meta">Easy, a few evenings</p>
+          <p>One repeated stitch, straight edges and a fringe.</p><span class="soon">Guide coming soon</span>
+        </li>
+        <li class="piece">
+          <img src="/img/photo-beanie.jpg" width="900" height="900" alt="" loading="lazy">
+          <h3>Striped beanie</h3>
+          <p class="piece-meta">Some practice, a weekend</p>
+          <p>Decreasing for a crown, ribbing and a pompom.</p><span class="soon">Guide coming soon</span>
+        </li>
+        <li class="piece">
+          <img src="/img/photo-bunny.jpg" width="900" height="900" alt="" loading="lazy">
+          <h3>Little bunny</h3>
+          <p class="piece-meta">Some practice, a weekend</p>
+          <p>Stuffed shapes, sewing up and placing a face.</p><span class="soon">Guide coming soon</span>
+        </li>
+        </ul>
+  </main>
+  <script src="/site.js" defer></script>
+</body>
+</html>

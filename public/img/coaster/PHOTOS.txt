@@ -1,0 +1,11 @@
+Put your coaster photos in this folder with these names. They appear in the guide on the next page load.
+
+round-1.jpg   after round 1 (mustard)
+round-2.jpg   after round 2 (rose)
+round-3.jpg   after round 3 (cream)
+round-4.jpg   after round 4 (rose)
+round-5.jpg   the scallops, before finishing
+finished.jpg  pinned, dried and trimmed
+
+.jpg, .jpeg, .png and .webp all work. iPhone .heic files don't: export them as JPEG first.
+Take them from straight above, roughly square, in daylight.
